@@ -152,24 +152,27 @@ def _do_git_push_locked():
         GIT_SYNC_STATUS["state"] = "syncing"
         GIT_SYNC_STATUS["message"] = "GitHub'ga yuklanmoqda..."
     try:
+        git_add_paths = [
+            p for p in [
+                'data/students.json',
+                'data/talabalar_bazasi.json',
+                'data/guruhlar.json',
+                'data/asl_guruhlar.json',
+                'data/guruh_tarixi.json',
+                'data/majlislar.json',
+                'data/Talabalar_Toliq_Royxati.xlsx',
+                'data/Talabalar_Yangilangan_Royxat.xlsx',
+                'qayta_tekshiruv/Talabalar_Yangilangan_Royxat.xlsx',
+                'hisobotlar/pdf_jurnallar',
+                'hisobotlar/rollar',
+                'scripts/verifications.json',
+                'scripts/remote_changes.json',
+                'scripts/manual_file_map.json',
+            ]
+            if os.path.exists(os.path.join(BASE_DIR, p))
+        ]
         result_add = subprocess.run(
-            ['git', 'add',
-             'eski_portal/index.html',
-             'data/students.json',
-             'data/talabalar_bazasi.json',
-             'data/guruhlar.json',
-             'data/asl_guruhlar.json',
-             'data/guruh_tarixi.json',
-             'data/majlislar.json',
-             'data/Talabalar_Toliq_Royxati.xlsx',
-             'data/Talabalar_Yangilangan_Royxat.xlsx',
-             'qayta_tekshiruv/Talabalar_Yangilangan_Royxat.xlsx',
-             'hisobotlar/pdf_jurnallar',
-             'hisobotlar/rollar',
-             'qayta_tekshiruv/pdf_jurnallar',
-             'scripts/verifications.json',
-             'scripts/remote_changes.json',
-             'scripts/manual_file_map.json'],
+            ['git', 'add', *git_add_paths],
             cwd=BASE_DIR, capture_output=True, text=True, timeout=30
         )
         # DIQQAT: 'git status --porcelain' kuzatilmayotgan (??) fayllarni ham

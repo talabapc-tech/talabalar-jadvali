@@ -453,7 +453,6 @@ def build_all_group_pdfs():
 
     target_dirs = [
         os.path.join(BASE_DIR, 'hisobotlar', 'pdf_jurnallar'),
-        os.path.join(BASE_DIR, 'qayta_tekshiruv', 'pdf_jurnallar')
     ]
 
     primary, mirrors = target_dirs[0], target_dirs[1:]
