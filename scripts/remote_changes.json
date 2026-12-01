@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "type": "update_student",
+    "data": {
+      "row": 336,
+      "fields": {
+        "group": "Talabalar safidan chiqarilganlar",
+        "buyruq": "T-66",
+        "buyruq_sana": "01.12.2026"
+      },
+      "shnum": "",
+      "pinfl": "63112035730054",
+      "ism": "Ergasheva Gulnoza"
+    },
+    "id": "chg_1796116029969_n6sum",
+    "created_at": "2026-12-01T09:07:09.969Z"
+  }
+]
