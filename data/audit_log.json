@@ -1,5 +1,21 @@
 [
   {
+    "id": "aud_1796116030985_jg36i",
+    "vaqt": "2026-12-01T09:07:10.985Z",
+    "amal": "update_student",
+    "row": 336,
+    "fish": "Ergasheva Gulnoza Jamol qizi",
+    "pinfl": "63112035730054",
+    "group": "Talabalar safidan chiqarilganlar",
+    "tafsilot": "group: 24-16 → Talabalar safidan chiqarilganlar, buyruq: — → T-66, buyruq_sana: — → 01.12.2026, chiqqan_guruh: — → 24-16",
+    "fields": {
+      "group": "Talabalar safidan chiqarilganlar",
+      "buyruq": "T-66",
+      "buyruq_sana": "01.12.2026",
+      "chiqqan_guruh": "24-16"
+    }
+  },
+  {
     "id": "aud_1795492027709_4gr8k",
     "vaqt": "2026-11-24T03:47:07.709Z",
     "amal": "add_student",
