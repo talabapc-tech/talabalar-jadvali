@@ -195,6 +195,20 @@
       }
     ]
   },
+  "336": {
+    "fish": "Ergasheva Gulnoza Jamol qizi",
+    "pinfl": "63112035730054",
+    "moves": [
+      {
+        "from": "24-16",
+        "to": "Talabalar safidan chiqarilganlar",
+        "buyruq": "T-66",
+        "buyruq_sana": "01.12.2026",
+        "vaqt": "2026-12-01T09:07:08.055Z",
+        "manba": "portal"
+      }
+    ]
+  },
   "360": {
     "fish": "Navro'zova Ro'zigul O'lmas qizi",
     "pinfl": "60310075680053",
