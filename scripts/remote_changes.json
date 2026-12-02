@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "type": "update_student",
+    "data": {
+      "row": 221,
+      "fields": {
+        "group": "24-15"
+      },
+      "shnum": "",
+      "pinfl": "42110975590034",
+      "ism": "Salimova Zarina"
+    },
+    "id": "chg_1796209385409_acnna",
+    "created_at": "2026-12-02T11:03:05.409Z"
+  }
+]
