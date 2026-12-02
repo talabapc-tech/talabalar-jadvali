@@ -1,5 +1,18 @@
 [
   {
+    "id": "aud_1796209386943_3mvx1",
+    "vaqt": "2026-12-02T11:03:06.943Z",
+    "amal": "update_student",
+    "row": 221,
+    "fish": "Salimova Zarina Sobirjon qizi",
+    "pinfl": "42110975590034",
+    "group": "24-15",
+    "tafsilot": "group: Talabalar safidan chiqarilganlar → 24-15",
+    "fields": {
+      "group": "24-15"
+    }
+  },
+  {
     "id": "aud_1796116030985_jg36i",
     "vaqt": "2026-12-01T09:07:10.985Z",
     "amal": "update_student",
