@@ -1,5 +1,21 @@
 [
   {
+    "id": "aud_1797408157420_zlagy",
+    "vaqt": "2026-12-16T08:02:37.420Z",
+    "amal": "update_student",
+    "row": 513,
+    "fish": "Ochilova Shaxlo Nematullo qizi",
+    "pinfl": "62305075590046",
+    "group": "Talabalar safidan chiqarilganlar",
+    "tafsilot": "group: 25-22 → Talabalar safidan chiqarilganlar, buyruq: — → T-67, buyruq_sana: — → 16.12.2026, chiqqan_guruh: — → 25-22",
+    "fields": {
+      "group": "Talabalar safidan chiqarilganlar",
+      "buyruq": "T-67",
+      "buyruq_sana": "16.12.2026",
+      "chiqqan_guruh": "25-22"
+    }
+  },
+  {
     "id": "aud_1796209386943_3mvx1",
     "vaqt": "2026-12-02T11:03:06.943Z",
     "amal": "update_student",
