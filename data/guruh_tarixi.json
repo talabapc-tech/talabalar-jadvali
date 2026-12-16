@@ -319,6 +319,20 @@
       }
     ]
   },
+  "513": {
+    "fish": "Ochilova Shaxlo Nematullo qizi",
+    "pinfl": "62305075590046",
+    "moves": [
+      {
+        "from": "25-22",
+        "to": "Talabalar safidan chiqarilganlar",
+        "buyruq": "T-67",
+        "buyruq_sana": "16.12.2026",
+        "vaqt": "2026-12-16T08:02:34.328Z",
+        "manba": "portal"
+      }
+    ]
+  },
   "520": {
     "fish": "Raxmatova Muxlisa Faxriddin qizi",
     "pinfl": "60404015720032",
