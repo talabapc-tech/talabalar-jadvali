@@ -1,18 +1,1 @@
-[
-  {
-    "type": "update_student",
-    "data": {
-      "row": 513,
-      "fields": {
-        "group": "Talabalar safidan chiqarilganlar",
-        "buyruq": "T-67",
-        "buyruq_sana": "16.12.2026"
-      },
-      "shnum": "",
-      "pinfl": "62305075590046",
-      "ism": "Ochilova Shaxlo"
-    },
-    "id": "chg_1797408156200_a6vwj",
-    "created_at": "2026-12-16T08:02:36.200Z"
-  }
-]
+[]
