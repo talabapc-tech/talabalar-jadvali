@@ -1,5 +1,18 @@
 [
   {
+    "id": "aud_1797494160004_8tvka",
+    "vaqt": "2026-12-17T07:56:00.003Z",
+    "amal": "update_student",
+    "row": 580,
+    "fish": "Samiyeva Zarifa Rustam qizi",
+    "pinfl": "41307995590017",
+    "group": "26-08",
+    "tafsilot": "group: 26-02 → 26-08",
+    "fields": {
+      "group": "26-08"
+    }
+  },
+  {
     "id": "aud_1797494120648_7mxj1",
     "vaqt": "2026-12-17T07:55:20.648Z",
     "amal": "add_student",
