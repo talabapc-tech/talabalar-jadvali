@@ -1,5 +1,18 @@
 [
   {
+    "id": "aud_1797493633649_58va6",
+    "vaqt": "2026-12-17T07:47:13.649Z",
+    "amal": "update_student",
+    "row": 15,
+    "fish": "Axmedova Saodat Hamro qizi",
+    "pinfl": "42504932740019",
+    "group": "26-09",
+    "tafsilot": "group: Talabalar safidan chiqarilganlar → 26-09",
+    "fields": {
+      "group": "26-09"
+    }
+  },
+  {
     "id": "aud_1797493339726_38yvb",
     "vaqt": "2026-12-17T07:42:19.726Z",
     "amal": "add_student",
