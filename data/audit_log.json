@@ -1,5 +1,31 @@
 [
   {
+    "id": "aud_1797494336738_cu2ip",
+    "vaqt": "2026-12-17T07:58:56.738Z",
+    "amal": "add_student",
+    "row": 0,
+    "fish": "Jumanova Sevinch Jaxongir qizi",
+    "pinfl": "60704075730010",
+    "group": "26-08",
+    "tafsilot": "Yangi talaba qo'shildi (26-08)",
+    "fields": {
+      "ism": "Jumanova Sevinch",
+      "ota": "Jaxongir qizi",
+      "group": "26-08",
+      "pv": "AD6434188",
+      "pinfl": "60704075730010",
+      "dob": "07.04.2007",
+      "ber": "11.03.2024",
+      "doc_tur": "Shahodatnoma",
+      "sh_doc": "UM 03299408",
+      "mak": "Qashqadaryo viloyati, Yakkabog' tumani 10-sonli umumiy o'rta ta'lim maktabi",
+      "yil": "2025",
+      "yon": "Hamshiralik ishi",
+      "shnum": "",
+      "tel": "+998958300798"
+    }
+  },
+  {
     "id": "aud_1797494160004_8tvka",
     "vaqt": "2026-12-17T07:56:00.003Z",
     "amal": "update_student",
