@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "type": "add_student",
+    "data": {
+      "ism": "G'aniyeva Shodiyona",
+      "ota": "O'tkir qizi",
+      "group": "26-08",
+      "pv": "AE4440555",
+      "pinfl": "60910085680025",
+      "dob": "09.10.2008",
+      "ber": "03.10.2023",
+      "doc_tur": "Shahodatnoma",
+      "sh_doc": "UM 03730557",
+      "mak": "Qashqadaryo viloyati, Kitob tumani 81-sonli umumiy o'rta ta'lim maktabi",
+      "yil": "2026",
+      "yon": "Hamshiralik ishi",
+      "shnum": "",
+      "tel": ""
+    },
+    "id": "chg_1797493964118_o2y6s",
+    "created_at": "2026-12-17T07:52:44.118Z"
+  }
+]
