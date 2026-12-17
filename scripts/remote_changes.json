@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "type": "add_student",
+    "data": {
+      "ism": "Karimova Zahro",
+      "ota": "Rovshan qizi",
+      "group": "26-09",
+      "pv": "AC0386392",
+      "pinfl": "41204965590100",
+      "dob": "12.04.1996",
+      "ber": "06.12.2018",
+      "doc_tur": "Diplom",
+      "sh_doc": "K 5487555",
+      "mak": "Shahrisabz pedagogika va turizm kasb-hunar kolleji",
+      "yil": "2019",
+      "yon": "Hamshiralik ishi",
+      "shnum": "",
+      "tel": ""
+    },
+    "id": "chg_1797493765585_t4zw9",
+    "created_at": "2026-12-17T07:49:25.585Z"
+  }
+]
