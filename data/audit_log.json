@@ -1,5 +1,31 @@
 [
   {
+    "id": "aud_1797494120648_7mxj1",
+    "vaqt": "2026-12-17T07:55:20.648Z",
+    "amal": "add_student",
+    "row": 0,
+    "fish": "Samiyeva Zarifa Rustam qizi",
+    "pinfl": "41307995590017",
+    "group": "26-02",
+    "tafsilot": "Yangi talaba qo'shildi (26-02)",
+    "fields": {
+      "ism": "Samiyeva Zarifa",
+      "ota": "Rustam qizi",
+      "group": "26-02",
+      "pv": "AE8295575",
+      "pinfl": "41307995590017",
+      "dob": "13.07.1999",
+      "ber": "17.08.2026",
+      "doc_tur": "Diplom",
+      "sh_doc": "K 4590298",
+      "mak": "2-Shahrisabz xizmat ko'rsatish kasb-hunar kolleji",
+      "yil": "2017",
+      "yon": "Hamshiralik ishi - 3 yillik",
+      "shnum": "",
+      "tel": "+998952773192"
+    }
+  },
+  {
     "id": "aud_1797493965281_gd1b7",
     "vaqt": "2026-12-17T07:52:45.281Z",
     "amal": "add_student",
