@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 12:49:35",
-  "total_students": 576,
+  "updated_at": "2026-12-17 12:51:20",
+  "total_students": 577,
   "students": [
     {
       "row": 238,
@@ -15907,8 +15907,40 @@
       "buyruq_sana": ""
     },
     {
-      "row": 577,
+      "row": 578,
       "tr": 498,
+      "shnum": "",
+      "sana": "17.12.2026",
+      "ism": "Baxromova Yulduz",
+      "ota": "Akmal qizi",
+      "fish": "Baxromova Yulduz Akmal qizi",
+      "yon": "Hamshiralik ishi",
+      "group": "26-09",
+      "pv": "AB7621666",
+      "pass_type": "Biometrik Pasport",
+      "pinfl": "60208015590022",
+      "dob": "02.08.2001",
+      "ber": "05.09.2017",
+      "sh_doc": "K 5476535",
+      "sh_qr": "",
+      "mak": "Shahrisabz agroiqtisodiyot kasb-hunar kolleji",
+      "doc_tur": "Diplom",
+      "yil": "2019",
+      "tel": "+998779233036",
+      "doc_file": "",
+      "status": "full",
+      "pass_fish": "",
+      "cert_fish": "Mavjud",
+      "name_match": "",
+      "name_flag": "",
+      "verified": "KUTILMOQDA",
+      "baza": "KIRITILDI",
+      "buyruq": "",
+      "buyruq_sana": ""
+    },
+    {
+      "row": 577,
+      "tr": 499,
       "shnum": "",
       "sana": "17.12.2026",
       "ism": "Karimova Zahro",
@@ -15940,7 +15972,7 @@
     },
     {
       "row": 576,
-      "tr": 499,
+      "tr": 500,
       "shnum": "",
       "sana": "17.12.2026",
       "ism": "Rashidova Farangiz",
@@ -15972,7 +16004,7 @@
     },
     {
       "row": 185,
-      "tr": 500,
+      "tr": 501,
       "shnum": "",
       "sana": "",
       "ism": "Abdixakimova Xurshida",
@@ -16004,7 +16036,7 @@
     },
     {
       "row": 186,
-      "tr": 501,
+      "tr": 502,
       "shnum": "",
       "sana": "",
       "ism": "Abdukarimova Nafosat",
@@ -16036,7 +16068,7 @@
     },
     {
       "row": 187,
-      "tr": 502,
+      "tr": 503,
       "shnum": "",
       "sana": "",
       "ism": "Abduvaliyeva Jasmina",
@@ -16068,7 +16100,7 @@
     },
     {
       "row": 188,
-      "tr": 503,
+      "tr": 504,
       "shnum": "",
       "sana": "",
       "ism": "Azizova Asila",
@@ -16100,7 +16132,7 @@
     },
     {
       "row": 189,
-      "tr": 504,
+      "tr": 505,
       "shnum": "",
       "sana": "",
       "ism": "Baxtiyorova Dinora",
@@ -16132,7 +16164,7 @@
     },
     {
       "row": 533,
-      "tr": 505,
+      "tr": 506,
       "shnum": "375",
       "sana": "",
       "ism": "Bozorova Aziza",
@@ -16164,7 +16196,7 @@
     },
     {
       "row": 190,
-      "tr": 506,
+      "tr": 507,
       "shnum": "",
       "sana": "",
       "ism": "Mahmudjonova Mohinur",
@@ -16196,7 +16228,7 @@
     },
     {
       "row": 191,
-      "tr": 507,
+      "tr": 508,
       "shnum": "",
       "sana": "",
       "ism": "Mahmudova Vasila",
@@ -16228,7 +16260,7 @@
     },
     {
       "row": 407,
-      "tr": 508,
+      "tr": 509,
       "shnum": "",
       "sana": "",
       "ism": "Murodullayeva Gulasal",
@@ -16260,7 +16292,7 @@
     },
     {
       "row": 192,
-      "tr": 509,
+      "tr": 510,
       "shnum": "",
       "sana": "",
       "ism": "Nasimova Durdona",
@@ -16292,7 +16324,7 @@
     },
     {
       "row": 360,
-      "tr": 510,
+      "tr": 511,
       "shnum": "",
       "sana": "",
       "ism": "Navro'zova Ro'zigul",
@@ -16324,7 +16356,7 @@
     },
     {
       "row": 193,
-      "tr": 511,
+      "tr": 512,
       "shnum": "",
       "sana": "",
       "ism": "Nishonova Hilola",
@@ -16356,7 +16388,7 @@
     },
     {
       "row": 194,
-      "tr": 512,
+      "tr": 513,
       "shnum": "",
       "sana": "",
       "ism": "Nomazova Rayhona",
@@ -16388,7 +16420,7 @@
     },
     {
       "row": 195,
-      "tr": 513,
+      "tr": 514,
       "shnum": "",
       "sana": "",
       "ism": "Norboboyeva Zahro",
@@ -16420,7 +16452,7 @@
     },
     {
       "row": 196,
-      "tr": 514,
+      "tr": 515,
       "shnum": "",
       "sana": "",
       "ism": "Omonova Dilorom",
@@ -16452,7 +16484,7 @@
     },
     {
       "row": 197,
-      "tr": 515,
+      "tr": 516,
       "shnum": "",
       "sana": "",
       "ism": "Otaqulova Moxiniso",
@@ -16484,7 +16516,7 @@
     },
     {
       "row": 288,
-      "tr": 516,
+      "tr": 517,
       "shnum": "",
       "sana": "",
       "ism": "Qulmamatova Hosila",
@@ -16516,7 +16548,7 @@
     },
     {
       "row": 198,
-      "tr": 517,
+      "tr": 518,
       "shnum": "",
       "sana": "",
       "ism": "Qurbonova Gulida",
@@ -16548,7 +16580,7 @@
     },
     {
       "row": 199,
-      "tr": 518,
+      "tr": 519,
       "shnum": "",
       "sana": "",
       "ism": "Raimova Zulfizar",
@@ -16580,7 +16612,7 @@
     },
     {
       "row": 550,
-      "tr": 519,
+      "tr": 520,
       "shnum": "",
       "sana": "",
       "ism": "Sanayeva Iroda",
@@ -16612,7 +16644,7 @@
     },
     {
       "row": 200,
-      "tr": 520,
+      "tr": 521,
       "shnum": "",
       "sana": "",
       "ism": "Sayfilloyeva Anisa",
@@ -16644,7 +16676,7 @@
     },
     {
       "row": 201,
-      "tr": 521,
+      "tr": 522,
       "shnum": "",
       "sana": "",
       "ism": "Sayfiyeva Parizod",
@@ -16676,7 +16708,7 @@
     },
     {
       "row": 202,
-      "tr": 522,
+      "tr": 523,
       "shnum": "",
       "sana": "",
       "ism": "Sayfullayeva Kumush",
@@ -16708,7 +16740,7 @@
     },
     {
       "row": 388,
-      "tr": 523,
+      "tr": 524,
       "shnum": "40",
       "sana": "",
       "ism": "Shamsiddinova Fotima",
@@ -16740,7 +16772,7 @@
     },
     {
       "row": 300,
-      "tr": 524,
+      "tr": 525,
       "shnum": "",
       "sana": "",
       "ism": "Sharifova Sevinch",
@@ -16772,7 +16804,7 @@
     },
     {
       "row": 203,
-      "tr": 525,
+      "tr": 526,
       "shnum": "",
       "sana": "",
       "ism": "Shodiyeva Fayyoza",
@@ -16804,7 +16836,7 @@
     },
     {
       "row": 389,
-      "tr": 526,
+      "tr": 527,
       "shnum": "",
       "sana": "",
       "ism": "Shodiyeva Gulasal",
@@ -16836,7 +16868,7 @@
     },
     {
       "row": 204,
-      "tr": 527,
+      "tr": 528,
       "shnum": "",
       "sana": "",
       "ism": "To'rayeva Elsenora",
@@ -16868,7 +16900,7 @@
     },
     {
       "row": 205,
-      "tr": 528,
+      "tr": 529,
       "shnum": "",
       "sana": "",
       "ism": "Uroqova Muslima",
@@ -16900,7 +16932,7 @@
     },
     {
       "row": 206,
-      "tr": 529,
+      "tr": 530,
       "shnum": "",
       "sana": "",
       "ism": "Usmonjonova Marjona",
@@ -16932,7 +16964,7 @@
     },
     {
       "row": 418,
-      "tr": 530,
+      "tr": 531,
       "shnum": "",
       "sana": "",
       "ism": "Usmonova Sabrina",
@@ -16964,7 +16996,7 @@
     },
     {
       "row": 207,
-      "tr": 531,
+      "tr": 532,
       "shnum": "",
       "sana": "",
       "ism": "Xusanboyeva Fotimaxon",
@@ -16996,7 +17028,7 @@
     },
     {
       "row": 208,
-      "tr": 532,
+      "tr": 533,
       "shnum": "",
       "sana": "",
       "ism": "Yusupova Asila",
@@ -17028,7 +17060,7 @@
     },
     {
       "row": 209,
-      "tr": 533,
+      "tr": 534,
       "shnum": "",
       "sana": "",
       "ism": "Abdialimova Nilufar",
@@ -17060,7 +17092,7 @@
     },
     {
       "row": 210,
-      "tr": 534,
+      "tr": 535,
       "shnum": "",
       "sana": "",
       "ism": "Baxtiyorova Fotima",
@@ -17092,7 +17124,7 @@
     },
     {
       "row": 336,
-      "tr": 535,
+      "tr": 536,
       "shnum": "",
       "sana": "",
       "ism": "Ergasheva Gulnoza",
@@ -17124,7 +17156,7 @@
     },
     {
       "row": 565,
-      "tr": 536,
+      "tr": 537,
       "shnum": "",
       "sana": "06.10.2026",
       "ism": "Ergasheva Madina",
@@ -17156,7 +17188,7 @@
     },
     {
       "row": 452,
-      "tr": 537,
+      "tr": 538,
       "shnum": "",
       "sana": "",
       "ism": "Eshmurodova Dinora",
@@ -17188,7 +17220,7 @@
     },
     {
       "row": 211,
-      "tr": 538,
+      "tr": 539,
       "shnum": "",
       "sana": "",
       "ism": "G'abborova Xosiyat",
@@ -17220,7 +17252,7 @@
     },
     {
       "row": 34,
-      "tr": 539,
+      "tr": 540,
       "shnum": "125",
       "sana": "2026-09-02",
       "ism": "G'iyosova Shodiyona",
@@ -17252,7 +17284,7 @@
     },
     {
       "row": 212,
-      "tr": 540,
+      "tr": 541,
       "shnum": "",
       "sana": "",
       "ism": "Hasanova Gulsevar",
@@ -17284,7 +17316,7 @@
     },
     {
       "row": 213,
-      "tr": 541,
+      "tr": 542,
       "shnum": "",
       "sana": "",
       "ism": "Jabborova Anora",
@@ -17316,7 +17348,7 @@
     },
     {
       "row": 214,
-      "tr": 542,
+      "tr": 543,
       "shnum": "",
       "sana": "",
       "ism": "Jumanova Xolinisa",
@@ -17348,7 +17380,7 @@
     },
     {
       "row": 215,
-      "tr": 543,
+      "tr": 544,
       "shnum": "",
       "sana": "",
       "ism": "Jumayeva Xurshida",
@@ -17380,7 +17412,7 @@
     },
     {
       "row": 62,
-      "tr": 544,
+      "tr": 545,
       "shnum": "314",
       "sana": "",
       "ism": "Mahmatqulova Nilufar",
@@ -17412,7 +17444,7 @@
     },
     {
       "row": 216,
-      "tr": 545,
+      "tr": 546,
       "shnum": "",
       "sana": "",
       "ism": "Mahmudova Munisa",
@@ -17444,7 +17476,7 @@
     },
     {
       "row": 217,
-      "tr": 546,
+      "tr": 547,
       "shnum": "",
       "sana": "",
       "ism": "Meyliqulova Sabrina",
@@ -17476,7 +17508,7 @@
     },
     {
       "row": 74,
-      "tr": 547,
+      "tr": 548,
       "shnum": "",
       "sana": "2026-09-17",
       "ism": "Muminova Durdona",
@@ -17508,7 +17540,7 @@
     },
     {
       "row": 81,
-      "tr": 548,
+      "tr": 549,
       "shnum": "206",
       "sana": "2026-08-21",
       "ism": "Mustafayeva Nargiza",
@@ -17540,7 +17572,7 @@
     },
     {
       "row": 218,
-      "tr": 549,
+      "tr": 550,
       "shnum": "",
       "sana": "",
       "ism": "Numonova Feruza",
@@ -17572,7 +17604,7 @@
     },
     {
       "row": 184,
-      "tr": 550,
+      "tr": 551,
       "shnum": "326",
       "sana": "",
       "ism": "Nurillayeva Dilsuz",
@@ -17604,7 +17636,7 @@
     },
     {
       "row": 513,
-      "tr": 551,
+      "tr": 552,
       "shnum": "",
       "sana": "",
       "ism": "Ochilova Shaxlo",
@@ -17636,7 +17668,7 @@
     },
     {
       "row": 219,
-      "tr": 552,
+      "tr": 553,
       "shnum": "",
       "sana": "",
       "ism": "Omonova Sumbula",
@@ -17668,7 +17700,7 @@
     },
     {
       "row": 220,
-      "tr": 553,
+      "tr": 554,
       "shnum": "",
       "sana": "",
       "ism": "Qarshiyeva Ruxshona",
@@ -17700,7 +17732,7 @@
     },
     {
       "row": 180,
-      "tr": 554,
+      "tr": 555,
       "shnum": "",
       "sana": "29.09.2026",
       "ism": "Qulmatova Shabbona",
@@ -17732,7 +17764,7 @@
     },
     {
       "row": 183,
-      "tr": 555,
+      "tr": 556,
       "shnum": "146",
       "sana": "",
       "ism": "Samatova Oydin",
@@ -17764,7 +17796,7 @@
     },
     {
       "row": 222,
-      "tr": 556,
+      "tr": 557,
       "shnum": "",
       "sana": "",
       "ism": "Saydaliyeva Sevinch",
@@ -17796,7 +17828,7 @@
     },
     {
       "row": 223,
-      "tr": 557,
+      "tr": 558,
       "shnum": "",
       "sana": "",
       "ism": "Soliyeva E'zoza",
@@ -17828,7 +17860,7 @@
     },
     {
       "row": 224,
-      "tr": 558,
+      "tr": 559,
       "shnum": "",
       "sana": "",
       "ism": "Suyunova Marjona",
@@ -17860,7 +17892,7 @@
     },
     {
       "row": 225,
-      "tr": 559,
+      "tr": 560,
       "shnum": "",
       "sana": "",
       "ism": "Suyunova Ruxshona",
@@ -17892,7 +17924,7 @@
     },
     {
       "row": 226,
-      "tr": 560,
+      "tr": 561,
       "shnum": "",
       "sana": "",
       "ism": "Suyunova Shaxlo",
@@ -17924,7 +17956,7 @@
     },
     {
       "row": 228,
-      "tr": 561,
+      "tr": 562,
       "shnum": "",
       "sana": "",
       "ism": "Toshkentova Sevinchoy",
@@ -17956,7 +17988,7 @@
     },
     {
       "row": 227,
-      "tr": 562,
+      "tr": 563,
       "shnum": "",
       "sana": "",
       "ism": "To'xtayeva Shirida",
@@ -17988,7 +18020,7 @@
     },
     {
       "row": 229,
-      "tr": 563,
+      "tr": 564,
       "shnum": "",
       "sana": "",
       "ism": "Tug'izova Zahro",
@@ -18020,7 +18052,7 @@
     },
     {
       "row": 138,
-      "tr": 564,
+      "tr": 565,
       "shnum": "21",
       "sana": "2026-09-02",
       "ism": "Turayeva Gulasal",
@@ -18052,7 +18084,7 @@
     },
     {
       "row": 368,
-      "tr": 565,
+      "tr": 566,
       "shnum": "",
       "sana": "",
       "ism": "Turdiqulova Dilfuza",
@@ -18084,7 +18116,7 @@
     },
     {
       "row": 230,
-      "tr": 566,
+      "tr": 567,
       "shnum": "",
       "sana": "",
       "ism": "Tursunova Sevinch",
@@ -18116,7 +18148,7 @@
     },
     {
       "row": 144,
-      "tr": 567,
+      "tr": 568,
       "shnum": "280",
       "sana": "2026-09-07",
       "ism": "Tuychiyeva Farzona",
@@ -18148,7 +18180,7 @@
     },
     {
       "row": 557,
-      "tr": 568,
+      "tr": 569,
       "shnum": "",
       "sana": "",
       "ism": "Uktamova Sarvinoz",
@@ -18180,7 +18212,7 @@
     },
     {
       "row": 150,
-      "tr": 569,
+      "tr": 570,
       "shnum": "283",
       "sana": "2026-09-07",
       "ism": "Usmonova Gulnoza",
@@ -18212,7 +18244,7 @@
     },
     {
       "row": 231,
-      "tr": 570,
+      "tr": 571,
       "shnum": "",
       "sana": "",
       "ism": "Usmonova Jasmina",
@@ -18244,7 +18276,7 @@
     },
     {
       "row": 232,
-      "tr": 571,
+      "tr": 572,
       "shnum": "",
       "sana": "",
       "ism": "Usmonova Shabbona",
@@ -18276,7 +18308,7 @@
     },
     {
       "row": 177,
-      "tr": 572,
+      "tr": 573,
       "shnum": "",
       "sana": "",
       "ism": "Uzoqova Fazilat",
@@ -18308,7 +18340,7 @@
     },
     {
       "row": 233,
-      "tr": 573,
+      "tr": 574,
       "shnum": "",
       "sana": "",
       "ism": "Xamrayeva Niginabonu",
@@ -18340,7 +18372,7 @@
     },
     {
       "row": 234,
-      "tr": 574,
+      "tr": 575,
       "shnum": "",
       "sana": "",
       "ism": "Yoqubova Maftuna",
@@ -18372,7 +18404,7 @@
     },
     {
       "row": 235,
-      "tr": 575,
+      "tr": 576,
       "shnum": "",
       "sana": "",
       "ism": "Yuldosheva Iroda",
@@ -18404,7 +18436,7 @@
     },
     {
       "row": 236,
-      "tr": 576,
+      "tr": 577,
       "shnum": "",
       "sana": "",
       "ism": "Ziyadullayeva Zahro",
