@@ -1,5 +1,31 @@
 [
   {
+    "id": "aud_1797493339726_38yvb",
+    "vaqt": "2026-12-17T07:42:19.726Z",
+    "amal": "add_student",
+    "row": 0,
+    "fish": "Rashidova Farangiz Qo'zi qizi",
+    "pinfl": "62307005590050",
+    "group": "26-09",
+    "tafsilot": "Yangi talaba qo'shildi (26-09)",
+    "fields": {
+      "ism": "Rashidova Farangiz",
+      "ota": "Qo'zi qizi",
+      "group": "26-09",
+      "pv": "AB7354161",
+      "pinfl": "62307005590050",
+      "dob": "23.07.2000",
+      "ber": "31.07.2017",
+      "doc_tur": "Diplom",
+      "sh_doc": "K 5466541",
+      "mak": "Chorshanbe qishloq xo'jalik kasb-hunar kolleji",
+      "yil": "2019",
+      "yon": "Hamshiralik ishi",
+      "shnum": "",
+      "tel": ""
+    }
+  },
+  {
     "id": "aud_1797408157420_zlagy",
     "vaqt": "2026-12-16T08:02:37.420Z",
     "amal": "update_student",
