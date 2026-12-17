@@ -1,5 +1,31 @@
 [
   {
+    "id": "aud_1797493965281_gd1b7",
+    "vaqt": "2026-12-17T07:52:45.281Z",
+    "amal": "add_student",
+    "row": 0,
+    "fish": "G'aniyeva Shodiyona O'tkir qizi",
+    "pinfl": "60910085680025",
+    "group": "26-08",
+    "tafsilot": "Yangi talaba qo'shildi (26-08)",
+    "fields": {
+      "ism": "G'aniyeva Shodiyona",
+      "ota": "O'tkir qizi",
+      "group": "26-08",
+      "pv": "AE4440555",
+      "pinfl": "60910085680025",
+      "dob": "09.10.2008",
+      "ber": "03.10.2023",
+      "doc_tur": "Shahodatnoma",
+      "sh_doc": "UM 03730557",
+      "mak": "Qashqadaryo viloyati, Kitob tumani 81-sonli umumiy o'rta ta'lim maktabi",
+      "yil": "2026",
+      "yon": "Hamshiralik ishi",
+      "shnum": "",
+      "tel": ""
+    }
+  },
+  {
     "id": "aud_1797493873033_udmwv",
     "vaqt": "2026-12-17T07:51:13.033Z",
     "amal": "add_student",
