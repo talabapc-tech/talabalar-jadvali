@@ -1,5 +1,31 @@
 [
   {
+    "id": "aud_1797493873033_udmwv",
+    "vaqt": "2026-12-17T07:51:13.033Z",
+    "amal": "add_student",
+    "row": 0,
+    "fish": "Baxromova Yulduz Akmal qizi",
+    "pinfl": "60208015590022",
+    "group": "26-09",
+    "tafsilot": "Yangi talaba qo'shildi (26-09)",
+    "fields": {
+      "ism": "Baxromova Yulduz",
+      "ota": "Akmal qizi",
+      "group": "26-09",
+      "pv": "AB7621666",
+      "pinfl": "60208015590022",
+      "dob": "02.08.2001",
+      "ber": "05.09.2017",
+      "doc_tur": "Diplom",
+      "sh_doc": "K 5476535",
+      "mak": "Shahrisabz agroiqtisodiyot kasb-hunar kolleji",
+      "yil": "2019",
+      "yon": "Hamshiralik ishi",
+      "shnum": "",
+      "tel": "+998779233036"
+    }
+  },
+  {
     "id": "aud_1797493766689_dadue",
     "vaqt": "2026-12-17T07:49:26.689Z",
     "amal": "add_student",
