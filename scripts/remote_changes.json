@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "type": "add_student",
+    "data": {
+      "ism": "Samiyeva Zarifa",
+      "ota": "Rustam qizi",
+      "group": "26-02",
+      "pv": "AE8295575",
+      "pinfl": "41307995590017",
+      "dob": "13.07.1999",
+      "ber": "17.08.2026",
+      "doc_tur": "Diplom",
+      "sh_doc": "K 4590298",
+      "mak": "2-Shahrisabz xizmat ko'rsatish kasb-hunar kolleji",
+      "yil": "2017",
+      "yon": "Hamshiralik ishi - 3 yillik",
+      "shnum": "",
+      "tel": "+998952773192"
+    },
+    "id": "chg_1797494119487_mpayr",
+    "created_at": "2026-12-17T07:55:19.487Z"
+  }
+]
