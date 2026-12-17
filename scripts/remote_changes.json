@@ -1,16 +1,1 @@
-[
-  {
-    "type": "update_student",
-    "data": {
-      "row": 15,
-      "fields": {
-        "group": "26-09"
-      },
-      "shnum": "258",
-      "pinfl": "42504932740019",
-      "ism": "Axmedova Saodat"
-    },
-    "id": "chg_1797493632678_hwt04",
-    "created_at": "2026-12-17T07:47:12.678Z"
-  }
-]
+[]

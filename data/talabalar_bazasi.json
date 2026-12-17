@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 12:42:28",
+  "updated_at": "2026-12-17 12:47:19",
   "total_students": 575,
   "students": [
     {
@@ -15875,8 +15875,40 @@
       "buyruq_sana": "02.09.2026"
     },
     {
-      "row": 576,
+      "row": 15,
       "tr": 497,
+      "shnum": "258",
+      "sana": "2026-09-18",
+      "ism": "Axmedova Saodat",
+      "ota": "Hamro qizi",
+      "fish": "Axmedova Saodat Hamro qizi",
+      "yon": "Hamshiralik ishi",
+      "group": "26-09",
+      "pv": "AD8221813",
+      "pass_type": "ID-karta",
+      "pinfl": "42504932740019",
+      "dob": "25.04.1993",
+      "ber": "13.08.2024",
+      "sh_doc": "K 1630107",
+      "sh_qr": "",
+      "mak": "Koson maishiy xizmat kasb-hunar kolleji",
+      "doc_tur": "Diplom",
+      "yil": "2010",
+      "tel": "+998 88 633-13-18",
+      "doc_file": "Axmedova Saodat 265.docx",
+      "status": "full",
+      "pass_fish": "Axmedova Saodat Hamro qizi",
+      "cert_fish": "",
+      "name_match": "Pasport: MOS",
+      "name_flag": "ok",
+      "verified": "TASDIQLANDI",
+      "baza": "KIRITILDI",
+      "buyruq": "",
+      "buyruq_sana": ""
+    },
+    {
+      "row": 576,
+      "tr": 498,
       "shnum": "",
       "sana": "17.12.2026",
       "ism": "Rashidova Farangiz",
@@ -15908,7 +15940,7 @@
     },
     {
       "row": 185,
-      "tr": 498,
+      "tr": 499,
       "shnum": "",
       "sana": "",
       "ism": "Abdixakimova Xurshida",
@@ -15940,7 +15972,7 @@
     },
     {
       "row": 186,
-      "tr": 499,
+      "tr": 500,
       "shnum": "",
       "sana": "",
       "ism": "Abdukarimova Nafosat",
@@ -15972,7 +16004,7 @@
     },
     {
       "row": 187,
-      "tr": 500,
+      "tr": 501,
       "shnum": "",
       "sana": "",
       "ism": "Abduvaliyeva Jasmina",
@@ -16004,7 +16036,7 @@
     },
     {
       "row": 188,
-      "tr": 501,
+      "tr": 502,
       "shnum": "",
       "sana": "",
       "ism": "Azizova Asila",
@@ -16036,7 +16068,7 @@
     },
     {
       "row": 189,
-      "tr": 502,
+      "tr": 503,
       "shnum": "",
       "sana": "",
       "ism": "Baxtiyorova Dinora",
@@ -16068,7 +16100,7 @@
     },
     {
       "row": 533,
-      "tr": 503,
+      "tr": 504,
       "shnum": "375",
       "sana": "",
       "ism": "Bozorova Aziza",
@@ -16100,7 +16132,7 @@
     },
     {
       "row": 190,
-      "tr": 504,
+      "tr": 505,
       "shnum": "",
       "sana": "",
       "ism": "Mahmudjonova Mohinur",
@@ -16132,7 +16164,7 @@
     },
     {
       "row": 191,
-      "tr": 505,
+      "tr": 506,
       "shnum": "",
       "sana": "",
       "ism": "Mahmudova Vasila",
@@ -16164,7 +16196,7 @@
     },
     {
       "row": 407,
-      "tr": 506,
+      "tr": 507,
       "shnum": "",
       "sana": "",
       "ism": "Murodullayeva Gulasal",
@@ -16196,7 +16228,7 @@
     },
     {
       "row": 192,
-      "tr": 507,
+      "tr": 508,
       "shnum": "",
       "sana": "",
       "ism": "Nasimova Durdona",
@@ -16228,7 +16260,7 @@
     },
     {
       "row": 360,
-      "tr": 508,
+      "tr": 509,
       "shnum": "",
       "sana": "",
       "ism": "Navro'zova Ro'zigul",
@@ -16260,7 +16292,7 @@
     },
     {
       "row": 193,
-      "tr": 509,
+      "tr": 510,
       "shnum": "",
       "sana": "",
       "ism": "Nishonova Hilola",
@@ -16292,7 +16324,7 @@
     },
     {
       "row": 194,
-      "tr": 510,
+      "tr": 511,
       "shnum": "",
       "sana": "",
       "ism": "Nomazova Rayhona",
@@ -16324,7 +16356,7 @@
     },
     {
       "row": 195,
-      "tr": 511,
+      "tr": 512,
       "shnum": "",
       "sana": "",
       "ism": "Norboboyeva Zahro",
@@ -16356,7 +16388,7 @@
     },
     {
       "row": 196,
-      "tr": 512,
+      "tr": 513,
       "shnum": "",
       "sana": "",
       "ism": "Omonova Dilorom",
@@ -16388,7 +16420,7 @@
     },
     {
       "row": 197,
-      "tr": 513,
+      "tr": 514,
       "shnum": "",
       "sana": "",
       "ism": "Otaqulova Moxiniso",
@@ -16420,7 +16452,7 @@
     },
     {
       "row": 288,
-      "tr": 514,
+      "tr": 515,
       "shnum": "",
       "sana": "",
       "ism": "Qulmamatova Hosila",
@@ -16452,7 +16484,7 @@
     },
     {
       "row": 198,
-      "tr": 515,
+      "tr": 516,
       "shnum": "",
       "sana": "",
       "ism": "Qurbonova Gulida",
@@ -16484,7 +16516,7 @@
     },
     {
       "row": 199,
-      "tr": 516,
+      "tr": 517,
       "shnum": "",
       "sana": "",
       "ism": "Raimova Zulfizar",
@@ -16516,7 +16548,7 @@
     },
     {
       "row": 550,
-      "tr": 517,
+      "tr": 518,
       "shnum": "",
       "sana": "",
       "ism": "Sanayeva Iroda",
@@ -16548,7 +16580,7 @@
     },
     {
       "row": 200,
-      "tr": 518,
+      "tr": 519,
       "shnum": "",
       "sana": "",
       "ism": "Sayfilloyeva Anisa",
@@ -16580,7 +16612,7 @@
     },
     {
       "row": 201,
-      "tr": 519,
+      "tr": 520,
       "shnum": "",
       "sana": "",
       "ism": "Sayfiyeva Parizod",
@@ -16612,7 +16644,7 @@
     },
     {
       "row": 202,
-      "tr": 520,
+      "tr": 521,
       "shnum": "",
       "sana": "",
       "ism": "Sayfullayeva Kumush",
@@ -16644,7 +16676,7 @@
     },
     {
       "row": 388,
-      "tr": 521,
+      "tr": 522,
       "shnum": "40",
       "sana": "",
       "ism": "Shamsiddinova Fotima",
@@ -16676,7 +16708,7 @@
     },
     {
       "row": 300,
-      "tr": 522,
+      "tr": 523,
       "shnum": "",
       "sana": "",
       "ism": "Sharifova Sevinch",
@@ -16708,7 +16740,7 @@
     },
     {
       "row": 203,
-      "tr": 523,
+      "tr": 524,
       "shnum": "",
       "sana": "",
       "ism": "Shodiyeva Fayyoza",
@@ -16740,7 +16772,7 @@
     },
     {
       "row": 389,
-      "tr": 524,
+      "tr": 525,
       "shnum": "",
       "sana": "",
       "ism": "Shodiyeva Gulasal",
@@ -16772,7 +16804,7 @@
     },
     {
       "row": 204,
-      "tr": 525,
+      "tr": 526,
       "shnum": "",
       "sana": "",
       "ism": "To'rayeva Elsenora",
@@ -16804,7 +16836,7 @@
     },
     {
       "row": 205,
-      "tr": 526,
+      "tr": 527,
       "shnum": "",
       "sana": "",
       "ism": "Uroqova Muslima",
@@ -16836,7 +16868,7 @@
     },
     {
       "row": 206,
-      "tr": 527,
+      "tr": 528,
       "shnum": "",
       "sana": "",
       "ism": "Usmonjonova Marjona",
@@ -16868,7 +16900,7 @@
     },
     {
       "row": 418,
-      "tr": 528,
+      "tr": 529,
       "shnum": "",
       "sana": "",
       "ism": "Usmonova Sabrina",
@@ -16900,7 +16932,7 @@
     },
     {
       "row": 207,
-      "tr": 529,
+      "tr": 530,
       "shnum": "",
       "sana": "",
       "ism": "Xusanboyeva Fotimaxon",
@@ -16932,7 +16964,7 @@
     },
     {
       "row": 208,
-      "tr": 530,
+      "tr": 531,
       "shnum": "",
       "sana": "",
       "ism": "Yusupova Asila",
@@ -16964,7 +16996,7 @@
     },
     {
       "row": 209,
-      "tr": 531,
+      "tr": 532,
       "shnum": "",
       "sana": "",
       "ism": "Abdialimova Nilufar",
@@ -16993,38 +17025,6 @@
       "baza": "KIRITILDI",
       "buyruq": "T-23",
       "buyruq_sana": "02.03.2026"
-    },
-    {
-      "row": 15,
-      "tr": 532,
-      "shnum": "258",
-      "sana": "2026-09-18",
-      "ism": "Axmedova Saodat",
-      "ota": "Hamro qizi",
-      "fish": "Axmedova Saodat Hamro qizi",
-      "yon": "Hamshiralik ishi",
-      "group": "Talabalar safidan chiqarilganlar",
-      "pv": "AD8221813",
-      "pass_type": "ID-karta",
-      "pinfl": "42504932740019",
-      "dob": "25.04.1993",
-      "ber": "13.08.2024",
-      "sh_doc": "K 1630107",
-      "sh_qr": "",
-      "mak": "Koson maishiy xizmat kasb-hunar kolleji",
-      "doc_tur": "Diplom",
-      "yil": "2010",
-      "tel": "+998 88 633-13-18",
-      "doc_file": "Axmedova Saodat 265.docx",
-      "status": "full",
-      "pass_fish": "Axmedova Saodat Hamro qizi",
-      "cert_fish": "",
-      "name_match": "Pasport: MOS",
-      "name_flag": "ok",
-      "verified": "TASDIQLANDI",
-      "baza": "KIRITILDI",
-      "buyruq": "",
-      "buyruq_sana": ""
     },
     {
       "row": 210,
