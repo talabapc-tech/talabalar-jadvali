@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 09:34:18",
+  "updated_at": "2026-12-18 09:36:21",
   "total_students": 582,
   "students": [
     {
@@ -15909,7 +15909,7 @@
     {
       "row": 583,
       "tr": 498,
-      "shnum": "",
+      "shnum": "259",
       "sana": "",
       "ism": "Jo'raqulova Ma'mura",
       "ota": "G'ayrat qizi",
@@ -15924,7 +15924,7 @@
       "sh_doc": "K 0240373",
       "sh_qr": "",
       "mak": "Kitob kommunal xo'jalik kasb-hunar kolleji",
-      "doc_tur": "Kollej",
+      "doc_tur": "Diplom",
       "yil": "2015",
       "tel": "+998919542717",
       "doc_file": "Jo'raqulova Ma'mura 259.docx",
@@ -15933,7 +15933,7 @@
       "cert_fish": "",
       "name_match": "",
       "name_flag": "",
-      "verified": "KUTILMOQDA",
+      "verified": "TASDIQLANDI",
       "baza": "KIRITILDI",
       "buyruq": "",
       "buyruq_sana": ""
@@ -15973,7 +15973,7 @@
     {
       "row": 582,
       "tr": 500,
-      "shnum": "",
+      "shnum": "260",
       "sana": "",
       "ism": "Raxmonova Nargiza",
       "ota": "Egamberdi qizi",
@@ -15988,16 +15988,16 @@
       "sh_doc": "K 1993283",
       "sh_qr": "",
       "mak": "Shahrisabz pedagogika kolleji",
-      "doc_tur": "Kollej",
+      "doc_tur": "Diplom",
       "yil": "2011",
-      "tel": "",
+      "tel": "+998941562021",
       "doc_file": "Raxmonova Nargiza  260.docx",
       "status": "full",
       "pass_fish": "",
       "cert_fish": "",
       "name_match": "",
       "name_flag": "",
-      "verified": "KUTILMOQDA",
+      "verified": "TASDIQLANDI",
       "baza": "KIRITILDI",
       "buyruq": "",
       "buyruq_sana": ""
