@@ -1,6 +1,6 @@
 import { unzipSync, zipSync, strFromU8, strToU8 } from 'fflate'
-import { GROUP_LEADERS } from './config'
-import { byName, formatDate, fullName, isOfficialGroup, isSecretGroup, tugilganTuman } from './student'
+import { GROUP_LEADERS, GROUP_TITLES } from './config'
+import { byName, formatDate, fullName, groupTitle, isOfficialGroup, isSecretGroup, studentYonalish, tugilganTuman } from './student'
 import type { Student } from './types'
 import ISTISNOLAR from './qabul-istisnolar.json'
 import { QABUL_FILE, QABUL_HEADERS, QABUL_PINFL_COL, QABUL_SHEET, QABUL_WIDTHS, REVIEW_COL, qabulCells, qabulRow, type QabulIstisno, type QabulRow } from './qabul'
@@ -16,8 +16,8 @@ export type Role = 'qabul_shablon' | 'toliq'
 export type SheetRole = 'guruh_rahbari' | 'toliq'
 
 export const ROLE_META: Record<Role, { file: string; title: string; sub: string }> = {
-  qabul_shablon: { file: `${QABUL_FILE}.xlsx`, title: QABUL_FILE, sub: "Barcha guruhlar, 16 ustun (tug'ilgan sana bilan), muassasa nomi UZ / EN / RU" },
-  toliq: { file: '4_Toliq_Malumotlar_Bazasi.xlsx', title: "To'liq ma'lumotlar", sub: 'Kontingent (formulalar bilan) + barcha ustunlar jamlangan baza' },
+  qabul_shablon: { file: `${QABUL_FILE}.xlsx`, title: QABUL_FILE, sub: "Barcha guruhlar, 17 ustun (yo'nalishi va tug'ilgan sana bilan), muassasa nomi UZ / EN / RU" },
+  toliq: { file: '4_Toliq_Malumotlar_Bazasi.xlsx', title: "To'liq ma'lumotlar", sub: "Kontingent (formulalar bilan) + yo'nalish va barcha ustunlar jamlangan baza" },
 }
 
 export type XLSXModule = typeof import('xlsx-js-style')
@@ -118,10 +118,10 @@ export function buildQabulShablonSheet(X: XLSXModule, students: Student[], trans
   const HEAD_ROW = 2
   const lastCol = QABUL_HEADERS.length - 1
   // Qisqa qiymatli ustunlar markazda, uzun matnlar chapda (qatorga o'raladi)
-  const CENTER = new Set([0, 1, 3, 4, 5, 6, 7, 13, 14, 15])
-  const BOLD = new Set([0, 2])
+  const CENTER = new Set([0, 1, 2, 4, 5, 6, 7, 8, 14, 15, 16])
+  const BOLD = new Set([0, 3])
 
-  const rows = students.map((s) => translate(qabulRow(s, (ISTISNOLAR as Record<string, QabulIstisno>)[String(s.pinfl || '').replace(/\D/g, '')])))
+  const rows = students.map((s) => translate(qabulRow({ ...s, yon: studentYonalish(s) }, (ISTISNOLAR as Record<string, QabulIstisno>)[String(s.pinfl || '').replace(/\D/g, '')])))
   const groupCount = new Set(rows.map((r) => r.group).filter(Boolean)).size
   const aoa: (string | number)[][] = [
     ['QABUL - 2026'],
@@ -172,8 +172,8 @@ export function buildQabulShablonSheet(X: XLSXModule, students: Student[], trans
     { s: { r: 1, c: 0 }, e: { r: 1, c: lastCol } },
   ]
   if (rows.length) ws['!autofilter'] = { ref: X.utils.encode_range({ s: { r: HEAD_ROW, c: 0 }, e: { r: aoa.length - 1, c: lastCol } }) }
-  // Sarlavha qatori va №, Guruhi, F.I.O ustunlari qotirilgan
-  ;(ws as any)['!freeze'] = { cols: 3, rows: HEAD_ROW + 1 }
+  // Sarlavha qatori va №, Guruhi, Yo'nalishi, F.I.O ustunlari qotirilgan
+  ;(ws as any)['!freeze'] = { cols: 4, rows: HEAD_ROW + 1 }
   return ws
 }
 
@@ -234,6 +234,7 @@ function parseStudentPhones(s: Student): { telShaxsiy: string; telOtaona: string
 export const C = {
   tr: { header: 'T/R', wch: 6, val: (_s: Student, i: number) => i + 1, num: true } as Col,
   group: { header: 'Guruh', wch: 10, val: (s: Student) => isSecretGroup(s.group) ? `${s.group} (asl: ${s.asl_guruh || '?'})` : s.group || '', center: true } as Col,
+  yon: { header: "Yo'nalishi", wch: 20, val: (s: Student) => studentYonalish(s), center: true } as Col,
   chiqqan: { header: 'Qaysi guruhdan chiqqan', wch: 16, val: (s: Student) => s.chiqqan_guruh || '', bold: true, center: true } as Col,
   buyruq: { header: 'Buyruq №', wch: 14, val: (s: Student) => s.buyruq || '', center: true } as Col,
   buyruqSana: { header: 'Buyruq sanasi', wch: 16, val: (s: Student) => s.buyruq_sana || '', center: true } as Col,
@@ -309,7 +310,7 @@ export const ROLES: Record<SheetRole, { bg: string; cols: Col[] }> = {
   guruh_rahbari: {
     bg: '4C1D95',
     cols: [
-      C.tr, C.group, C.leader, C.shnum, C.fish,
+      C.tr, C.group, C.yon, C.leader, C.shnum, C.fish,
       { ...C.dob, header: "Tug'ilgan sanasi (dd.mm.yyyy)", wch: 20, bold: true },
       C.viloyatTuman, C.mfy, C.kochaUy, C.manzilToliq, C.qatnov,
       C.telTalaba, C.telOtaona, C.telKim,
@@ -318,9 +319,9 @@ export const ROLES: Record<SheetRole, { bg: string; cols: Col[] }> = {
   },
   toliq: {
     bg: '0F172A',
-    // 20 ustun — tasdiqlangan tartib (guruh rahbari jadval tepasidagi kontingent blokida)
+    // 21 ustun — tasdiqlangan tartib (yo'nalishi ustuni bilan; guruh rahbari jadval tepasidagi kontingent blokida)
     cols: [
-      C.tr, C.group, C.fish,
+      C.tr, C.group, C.yon, C.fish,
       { ...C.dob, header: "Tug'ilgan sanasi (dd.mm.yyyy)", wch: 18, bold: true },
       C.pv, C.pinfl, C.ber, C.docTur, C.shDoc, C.mak, C.yil,
       C.viloyatTuman, C.mfy, C.kochaUy, C.qatnov,
@@ -397,7 +398,7 @@ export function buildSheet(X: XLSXModule, students: Student[], role: SheetRole, 
 function buildToliqSheet(X: XLSXModule, students: Student[]) {
   const cols = ROLES.toliq.cols
   const groups = [...new Set(students.map((s) => (s.group || '').trim()).filter(Boolean))].sort(groupOrder)
-  const KOUNT_HEADERS = ['№', 'Guruh', 'Guruh rahbari', 'Talabalar soni']
+  const KOUNT_HEADERS = ['№', 'Guruh', "Yo'nalishi", 'Guruh rahbari', 'Talabalar soni']
   // 0: sarlavha, 1: ustunlar, 2..: guruhlar, JAMI, bo'sh qator — keyin jadval sarlavhasi
   const offset = groups.length + 4
   const first = offset + 2 // jadvalning birinchi talaba qatori (Excelda 1 dan)
@@ -424,17 +425,19 @@ function buildToliqSheet(X: XLSXModule, students: Student[]) {
         const alt = r % 2 === 0
         put(r, 0, { t: 'n', v: i + 1 }, cell(alt, true, true, '475569'))
         put(r, 1, { t: 's', v: g }, cell(alt, true, true))
-        put(r, 2, { t: 's', v: GROUP_LEADERS[g] || '—' }, cell(alt, false, false))
+        put(r, 2, { t: 's', v: GROUP_TITLES[g] || groupTitle(g) }, cell(alt, false, true))
+        put(r, 3, { t: 's', v: GROUP_LEADERS[g] || '—' }, cell(alt, false, false))
         // "26-07 (asl: ?)" kabi yozuvlar ham sanalsin deb prefiks bo'yicha
-        put(r, 3, { t: 'n', f: `COUNTIF(${groupRange},B${xr}&"*")`, v: n }, cell(alt, true, true))
+        put(r, 4, { t: 'n', f: `COUNTIF(${groupRange},B${xr}&"*")`, v: n }, cell(alt, true, true))
       })
 
       const jr = 2 + groups.length
       const totalStyle = total(cell(false, true, true))
       put(jr, 0, { t: 's', v: '' }, totalStyle)
       put(jr, 1, { t: 's', v: 'JAMI' }, totalStyle)
-      put(jr, 2, { t: 's', v: `${groups.length} ta guruh` }, total(cell(false, true, false)))
-      put(jr, 3, { t: 'n', f: `SUM(D3:D${2 + groups.length})`, v: sumAll }, totalStyle)
+      put(jr, 2, { t: 's', v: '' }, totalStyle)
+      put(jr, 3, { t: 's', v: `${groups.length} ta guruh` }, total(cell(false, true, false)))
+      put(jr, 4, { t: 'n', f: `SUM(E3:E${2 + groups.length})`, v: sumAll }, totalStyle)
 
       ws['!merges'] = [{ s: { r: 0, c: 0 }, e: { r: 0, c: KOUNT_HEADERS.length - 1 } }]
       ws['!autofilter'] = { ref: X.utils.encode_range({ s: { r: offset, c: 0 }, e: { r: last - 1, c: tcols.length - 1 } }) }

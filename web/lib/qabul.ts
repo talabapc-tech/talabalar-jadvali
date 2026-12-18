@@ -28,6 +28,7 @@ export interface QabulInput {
   sh_doc?: string
   yil?: string
   group?: string
+  yon?: string
   /** Bazada telefon bo'lmasa qo'shimcha manbadan (masalan shartnoma .docx) topilgan raqamlar */
   extraPhones?: string[]
   manzil_tuman?: string
@@ -63,6 +64,7 @@ export interface QabulRow {
   diplom: string
   yillar: string
   group: string
+  yon: string
   /** Qo'lda tekshirish kerak bo'lgan ustunlar (tarjima qoidasi topilmadi va h.k.) */
   review: string[]
 }
@@ -70,6 +72,7 @@ export interface QabulRow {
 export const QABUL_HEADERS = [
   '№',
   'Guruhi',
+  "Yo'nalishi",
   'F.I.O',
   "Tug'ilgan sana (kun.oy.yil)",
   'JSHSHIR',
@@ -86,7 +89,7 @@ export const QABUL_HEADERS = [
   'Boshlagan va tugatgan yili',
 ]
 /** Ustun kengliklari (Excel birligida) */
-export const QABUL_WIDTHS = [5, 9, 42, 15, 17, 14, 17, 17, 26, 26, 38, 34, 38, 14, 19, 13]
+export const QABUL_WIDTHS = [5, 9, 20, 42, 15, 17, 14, 17, 17, 26, 26, 38, 34, 38, 14, 19, 13]
 /** Sahifa nomi */
 export const QABUL_SHEET = 'Лист1'
 
@@ -435,6 +438,10 @@ export function qabulRow(s: QabulInput, istisno?: QabulIstisno): QabulRow {
   if (inst.review) review.push('makEn', 'makRu')
   if (!viloyat) review.push('viloyat')
 
+  const grp = cleanText(s.group)
+  const rawYon = cleanText(s.yon).replace(/\s*[-–—]\s*\d+\s*yillik\s*$/i, '').trim()
+  const yon = rawYon || ((grp === '26-01' || grp.endsWith('-01')) ? 'Farmatsiya ishi' : 'Hamshiralik ishi')
+
   return {
     fio,
     dob: normDob(s.dob),
@@ -450,22 +457,23 @@ export function qabulRow(s: QabulInput, istisno?: QabulIstisno): QabulRow {
     eduType: inst.type,
     diplom: shDoc,
     yillar: istisno?.shablon_yillar || studyYears(String(s.yil ?? ''), inst.type),
-    group: cleanText(s.group),
+    group: grp,
+    yon,
     review,
   }
 }
 
-/** Excel qatori (№ bilan) — QABUL_HEADERS tartibida (16 ustun) */
+/** Excel qatori (№ bilan) — QABUL_HEADERS tartibida (17 ustun) */
 export function qabulCells(r: QabulRow, idx: number): (string | number)[] {
   const num9 = (t: string) => (/^\d{9}$/.test(t) ? Number(t) : t)
   return [
-    idx + 1, r.group, r.fio, r.dob, r.pinfl, r.pv, num9(r.tel1), num9(r.tel2), r.viloyat, r.manzil,
+    idx + 1, r.group, r.yon, r.fio, r.dob, r.pinfl, r.pv, num9(r.tel1), num9(r.tel2), r.viloyat, r.manzil,
     r.makUz, r.makEn, r.makRu, r.eduType, r.diplom, r.yillar,
   ]
 }
 
 /** review maydon nomi → 0 dan boshlangan ustun indeksi (sariq — qo'lda tekshirish) */
-export const REVIEW_COL: Record<string, number> = { viloyat: 8, makEn: 11, makRu: 12 }
+export const REVIEW_COL: Record<string, number> = { viloyat: 9, makEn: 12, makRu: 13 }
 /** JSHSHIR ustuni (matn sifatida yoziladi) */
-export const QABUL_PINFL_COL = 4
+export const QABUL_PINFL_COL = 5
 export const QABUL_FILE = 'QABUL - 2026'

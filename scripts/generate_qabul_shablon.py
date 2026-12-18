@@ -33,23 +33,39 @@ OUT_DIR_GROUPS = os.path.join(ROOT, 'hisobotlar', 'qabul', 'guruhlar')
 
 # web/lib/qabul.ts dagi QABUL_HEADERS / QABUL_WIDTHS / QABUL_SHEET bilan bir xil
 HEADERS = [
-    '№', 'Guruhi', 'F.I.O', "Tug'ilgan sana (kun.oy.yil)", 'JSHSHIR', 'Pasport seriya raqami',
+    '№', 'Guruhi', "Yo'nalishi", 'F.I.O', "Tug'ilgan sana (kun.oy.yil)", 'JSHSHIR', 'Pasport seriya raqami',
     'Tel raqam(pastdagi shablondagidek kiritilsin)', '2-Tel raqam(pastdagi shablondagidek kiritilsin)',
     'Yashash viloyat+tumani', 'UY manzili',
     'Avval o`qigan muassasa nomi(Uzbek tilida)', 'Avval o`qigan muassasa nomi(Ingliz tilida)',
     'Avval o`qigan muassasa nomi(Rus tilida)',
     'Maktab, kollej va HK', 'Avval olgan diplom seriya+raqami', 'Boshlagan va tugatgan yili',
 ]
-WIDTHS = [5, 9, 42, 15, 17, 14, 17, 17, 26, 26, 38, 34, 38, 14, 19, 13]
+WIDTHS = [5, 9, 20, 42, 15, 17, 14, 17, 17, 26, 26, 38, 34, 38, 14, 19, 13]
 SHEET = 'Лист1'
-REVIEW_COL = {'viloyat': 9, 'makEn': 12, 'makRu': 13}  # 1 dan boshlangan ustun
+REVIEW_COL = {'viloyat': 10, 'makEn': 13, 'makRu': 14}  # 1 dan boshlangan ustun
+
+
+def _load_group_yons() -> dict[str, str]:
+    p = os.path.join(ROOT, 'data', 'guruhlar.json')
+    if not os.path.exists(p):
+        return {}
+    try:
+        with open(p, encoding='utf-8') as f:
+            raw = json.load(f)
+        return {k: str(v.get('yonalish', '')).strip() for k, v in raw.items() if isinstance(v, dict) and v.get('yonalish')}
+    except Exception:
+        return {}
 
 
 def qabul_rows(students: list[dict]) -> list[dict]:
     """web/lib/qabul.ts → qabulRow() natijalari (tartib saqlanadi)."""
+    group_yons = _load_group_yons()
     items = []
     for s in students:
         student = {k: v for k, v in s.items() if not k.startswith('_')}
+        grp = str(student.get('group') or '').strip()
+        if grp in group_yons:
+            student['yon'] = group_yons[grp]
         n = s['_n']
         if n.get('tel_manba') not in ('baza', ''):
             student['extraPhones'] = n['phones']
@@ -61,7 +77,7 @@ def qabul_rows(students: list[dict]) -> list[dict]:
 
 def row_cells(r: dict, idx: int) -> list:
     num9 = lambda t: int(t) if len(t) == 9 and t.isdigit() else t  # noqa: E731
-    return [idx, r['group'], r['fio'], r['dob'], r['pinfl'], r['pv'], num9(r['tel1']), num9(r['tel2']), r['viloyat'], r['manzil'],
+    return [idx, r['group'], r['yon'], r['fio'], r['dob'], r['pinfl'], r['pv'], num9(r['tel1']), num9(r['tel2']), r['viloyat'], r['manzil'],
             r['makUz'], r['makEn'], r['makRu'], r['eduType'], r['diplom'], r['yillar']]
 
 
@@ -77,8 +93,8 @@ def populate_sheet(ws, rows: list[dict]):
     bold = Font(name='Calibri', size=11, bold=True, color=black)
     fill_review = PatternFill('solid', start_color='FFF2CC')
     fill_head = PatternFill('solid', start_color='D9D9D9')
-    center_cols = {1, 2, 4, 5, 6, 7, 8, 14, 15, 16}  # 1 dan boshlangan
-    bold_cols = {1, 3}
+    center_cols = {1, 2, 3, 5, 6, 7, 8, 9, 15, 16, 17}  # 1 dan boshlangan
+    bold_cols = {1, 4}
     last = len(HEADERS)
 
     for c, w in enumerate(WIDTHS, 1):
@@ -114,7 +130,7 @@ def populate_sheet(ws, rows: list[dict]):
 
     if rows:
         ws.auto_filter.ref = f"A3:{get_column_letter(last)}{len(rows) + 3}"
-    ws.freeze_panes = 'D4'
+    ws.freeze_panes = 'E4'
 
 
 def sort_rows(rows: list[dict]) -> list[dict]:

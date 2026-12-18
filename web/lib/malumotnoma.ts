@@ -1,3 +1,4 @@
+import { GROUP_TITLES } from '@/lib/config'
 import { fullName, isOfficialGroup } from '@/lib/student'
 import type { Student } from '@/lib/types'
 
@@ -44,11 +45,12 @@ function oquvYiliBoshi(sana: string): number {
 
 /**
  * Ta'lim yo'nalishi qoidasi:
- * - 01-guruh (masalan 26-01) qat'iy "Farmatsiya ishi"
- * - Qolgan barcha guruhlar qat'iy "Hamshiralik ishi"
+ * - Guruh sozlamalarida (data/guruhlar.json) ko'rsatilgan yo'nalish ustuvor (masalan 26-01, 26-09 → "Farmatsiya ishi")
+ * - Sozlamada topilmasa: 01-guruhlar "Farmatsiya ishi", qolganlari "Hamshiralik ishi"
  */
 export function yonalishOfGroup(group: string | undefined): string {
   const g = String(group || '').trim()
+  if (GROUP_TITLES[g]) return GROUP_TITLES[g]
   if (g === '26-01' || g.endsWith('-01')) return 'Farmatsiya ishi'
   return 'Hamshiralik ishi'
 }

@@ -48,7 +48,22 @@ export function academicGroups(students: Student[], kurs?: number | null): strin
 }
 
 export function groupTitle(g: string): string {
-  return GROUP_TITLES[g] || 'Hamshiralik ishi'
+  const t = String(g || '').trim()
+  if (GROUP_TITLES[t]) return GROUP_TITLES[t]
+  if (t === '26-01' || t.endsWith('-01')) return 'Farmatsiya ishi'
+  return 'Hamshiralik ishi'
+}
+
+/** Talabaning ta'lim yo'nalishi: guruh sozlamalaridan (data/guruhlar.json), maxsus guruhda esa chiqqan guruh / yon maydonidan */
+export function studentYonalish(s: Pick<Student, 'group' | 'yon' | 'chiqqan_guruh'>): string {
+  const g = String(s.group || '').trim()
+  if (GROUP_TITLES[g]) return GROUP_TITLES[g]
+  const from = String(s.chiqqan_guruh || '').trim()
+  if (from && GROUP_TITLES[from]) return GROUP_TITLES[from]
+  const raw = String(s.yon || '').replace(/\s*[-–—]\s*\d+\s*yillik\s*$/i, '').trim()
+  if (raw) return raw
+  if (g === '26-01' || g.endsWith('-01')) return 'Farmatsiya ishi'
+  return 'Hamshiralik ishi'
 }
 
 /** Guruh tanlash ro'yxati: akademik guruhlar va maxsus guruhlar */
@@ -309,7 +324,7 @@ export function buildAddedStudent(f: EditFields, row: number): Student {
     ism,
     ota,
     fish,
-    yon: f.yon || ((f.group === '26-01' || (f.group && f.group.endsWith('-01'))) ? 'Farmatsiya ishi' : 'Hamshiralik ishi'),
+    yon: f.yon || groupTitle(f.group || '26-02'),
     group: f.group || '26-02',
     pv,
     pass_type,

@@ -3,6 +3,7 @@ import { buildRoleXlsx, type Role } from '../excel-build'
 import ISTISNOLAR from '../qabul-istisnolar.json'
 import { qabulRow, type QabulIstisno, type QabulRow } from '../qabul'
 import type { Student } from '../types'
+import { loadGroupSettings } from './source'
 import { translateInstitutions } from './qabul-translate'
 
 /*
@@ -54,6 +55,7 @@ function translate(r: QabulRow): QabulRow {
 }
 
 /** Bot uchun tayyor fayl: QABUL - 2026 (barcha guruhlar) yoki To'liq ma'lumotlar */
-export function buildBotXlsx(students: Student[], role: Role) {
+export async function buildBotXlsx(students: Student[], role: Role) {
+  await loadGroupSettings()
   return buildRoleXlsx(students, role, { prepareQabul, translate, utcOffsetHours: 5 })
 }

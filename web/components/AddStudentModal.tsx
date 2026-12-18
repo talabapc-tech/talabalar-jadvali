@@ -4,8 +4,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AlertTriangle, Award, Camera, Check, FileText, IdCard, Loader2, Plus, Save, Sparkles, Trash2, UserPlus, X } from 'lucide-react'
 import { analyzeAndUploadDocs, getSavedAiModel, setSavedAiModel } from '@/lib/ai-doc'
 import { getActiveAllowedModels } from '@/lib/settings'
-import { YON_OPTIONS } from '@/lib/config'
-import { decodePinfl, dobFromPinfl, findDuplicates, fullName, groupOptions, isAcademicLeave, isOfficialGroup, isWithdrawn } from '@/lib/student'
+import { GROUP_TITLES, YON_OPTIONS } from '@/lib/config'
+import { decodePinfl, dobFromPinfl, findDuplicates, fullName, groupOptions, groupTitle, isAcademicLeave, isOfficialGroup, isWithdrawn } from '@/lib/student'
 import type { EditFields, Student } from '@/lib/types'
 import DocDropZone from './DocDropZone'
 import Lightbox from './Lightbox'
@@ -62,7 +62,7 @@ function makeInitial(group?: string): EditFields {
     sh_doc: '',
     mak: '',
     yil: '2026',
-    yon: validGroup === '26-01' ? 'Farmatsiya ishi' : 'Hamshiralik ishi - 3 yillik',
+    yon: groupTitle(validGroup),
     shnum: '',
     group: validGroup,
     tel: '',
@@ -167,7 +167,7 @@ export default function AddStudentModal({ all, defaultGroup, onClose, onAdd }: P
     setF((x) => ({
       ...x,
       group: g,
-      yon: (g === '26-01' || g.endsWith('-01')) ? 'Farmatsiya ishi' : 'Hamshiralik ishi',
+      yon: GROUP_TITLES[g] || groupTitle(g),
     }))
   }
 
@@ -384,7 +384,7 @@ export default function AddStudentModal({ all, defaultGroup, onClose, onAdd }: P
                 <Input label="Tugatgan ta'lim muassasasi" value={f.mak || ''} onChange={set('mak')} placeholder="Shahrisabz tumani 14-sonli maktab" />
               </div>
               <Input label="Bitirgan yili" value={f.yil || ''} onChange={set('yil')} mono placeholder="2026" inputMode="numeric" />
-              <Choice label="Yo'nalishi" value={f.yon || ((f.group === '26-01' || (f.group && f.group.endsWith('-01'))) ? 'Farmatsiya ishi' : 'Hamshiralik ishi')} onChange={set('yon')} options={YON_OPTIONS.map((y) => [y, y])} />
+              <Choice label="Yo'nalishi" value={f.yon || groupTitle(f.group || '26-02')} onChange={set('yon')} options={YON_OPTIONS.map((y) => [y, y])} />
             </div>
           </section>
 

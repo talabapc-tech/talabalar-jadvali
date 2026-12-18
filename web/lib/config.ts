@@ -66,6 +66,8 @@ export const DEFAULT_GROUP_SETTINGS: GroupSettings = {
   '26-05': s(1, 'Rayimova Xurshida Mahmanazar qizi'),
   '26-06': s(1, "Yo'ldoshev Oybek Alikulovich"),
   '26-07': s(1, 'Asraliyev Asomiddin Fayzullayevich'),
+  '26-08': s(1, '', 'Hamshiralik ishi'),
+  '26-09': s(1, '', 'Farmatsiya ishi'),
   '24-15': s(2, 'Asraliyev Asomiddin Fayzullayevich'),
   '24-16': s(2, "Yo'ldoshev Oybek Alikulovich"),
   '25-16': s(2, 'Xidirova Nargiza Bahirovna'),

@@ -1,7 +1,7 @@
 import 'server-only'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
-import { applyGroupSettings, DEFAULT_GROUP_SETTINGS, sanitizeGroupSettings, SECRET_GROUP, type GroupSettings } from '@/lib/config'
+import { applyGroupSettings, DEFAULT_GROUP_SETTINGS, GROUP_TITLES, sanitizeGroupSettings, SECRET_GROUP, type GroupSettings } from '@/lib/config'
 import { buildAddedStudent, fullName, isLeftGroup, lastMoveInto, normalizeShnum, isWithdrawn, isOfficialGroup } from '@/lib/student'
 import type { Change, EditFields, GroupMove, Student } from '@/lib/types'
 import type { StaffMember } from '@/lib/staff'
@@ -539,7 +539,7 @@ async function sendLocal(change: Change): Promise<void> {
           cert_tur: d.doc_tur || 'Shahodatnoma',
           maktab: d.mak || '',
           yil: d.yil || '2024',
-          yonalis: d.yon || ((d.group === '26-01' || (d.group && d.group.endsWith('-01'))) ? 'Farmatsiya ishi' : 'Hamshiralik ishi'),
+          yonalis: d.yon || (d.group ? GROUP_TITLES[d.group] : undefined) || ((d.group === '26-01' || (d.group && d.group.endsWith('-01'))) ? 'Farmatsiya ishi' : 'Hamshiralik ishi'),
           tel: d.tel || '',
           group: d.group || '26-02',
         }],
