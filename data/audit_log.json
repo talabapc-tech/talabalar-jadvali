@@ -1,5 +1,32 @@
 [
   {
+    "id": "aud_1797846323945_cv1fu",
+    "vaqt": "2026-12-21T09:45:23.945Z",
+    "amal": "add_student",
+    "row": 0,
+    "fish": "Toibova Gulshoda O'ktamjon qizi",
+    "pinfl": "62008035590051",
+    "group": "26-08",
+    "tafsilot": "Yangi talaba qo'shildi (26-08)",
+    "fields": {
+      "ism": "Toibova Gulshoda",
+      "ota": "O'ktamjon qizi",
+      "group": "26-08",
+      "pv": "AD0272439",
+      "pinfl": "62008035590051",
+      "dob": "20.08.2003",
+      "ber": "29.03.2021",
+      "doc_tur": "Shahodatnoma",
+      "sh_doc": "UM 0883310",
+      "mak": "17-sonli umumiy o'rta ta'lim maktabi",
+      "yil": "2021",
+      "yon": "Hamshiralik ishi",
+      "shnum": "",
+      "tel": "",
+      "doc_file": "Talaba_0.docx"
+    }
+  },
+  {
     "id": "aud_1797494336738_cu2ip",
     "vaqt": "2026-12-17T07:58:56.738Z",
     "amal": "add_student",
